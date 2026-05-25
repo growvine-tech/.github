@@ -49,7 +49,7 @@
 
 ## 🏢 Who We Are
 
-**Growvine** is a results-driven **IT Solution Provider** headquartered in Dhaka, Bangladesh — helping startups and businesses across the globe turn vision into measurable, scalable growth.
+**Growvine** is a results-driven **IT Solution Provider** headquartered in Dhaka, Bangladesh & Kuala Lumpur, Malaysia — helping startups and businesses across the globe turn vision into measurable, scalable growth.
 
 We combine **strategic thinking with technical excellence** to deliver web platforms, mobile applications, automation systems, and custom software that solve real business problems. Our team is built from experienced full-stack engineers, designers, and automation specialists who work as an extension of your team.
 
