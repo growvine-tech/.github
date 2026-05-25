@@ -15,7 +15,9 @@
 
 <!-- ANIMATED TYPING -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=800&color=10B981&center=true&vCenter=true&width=850&height=45&lines=🌱+IT+Solution+Provider+%7C+From+Vision+to+Growth;🌐+Website+Development+%7C+Next.js+%7C+React+%7C+WordPress;📱+Mobile+App+Development+%7C+React+Native+%7C+Expo;🤖+Outreach+Automation+%7C+Unipile+%7C+LinkedIn+%7C+Email;⚙️+Custom+Software+%7C+SaaS+%7C+API+%7C+Cloud;📍+Dhaka%2C+Bangladesh+%7C+Kuala+Lumpur%2C+Malaysia" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=800&color=10B981&center=true&vCenter=true&width=800&height=45&lines=%F0%9F%8C%B1%20IT%20Solution%20Provider%20%7C%20From%20Vision%20to%20Growth;%F0%9F%8C%90%20Website%20Dev%20%7C%20Next.js%20%7C%20React%20%7C%20WordPress;%F0%9F%93%B1%20Mobile%20Apps%20%7C%20React%20Native%20%7C%20Expo;%F0%9F%A4%96%20Outreach%20Automation%20%7C%20Unipile%20%7C%20LinkedIn;%E2%9A%99%EF%B8%8F%20Custom%20Software%20%7C%20SaaS%20%7C%20API%20%7C%20Cloud;%F0%9F%93%8D%20Dhaka%2C%20Bangladesh%20%7C%20Kuala%20Lumpur%2C%20Malaysia" alt="Typing SVG" />
+  </a>
 </p>
 
 <!-- BADGES -->
